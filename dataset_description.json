@@ -1,0 +1,24 @@
+{
+  "Name": "How do humans process audiovisual cues for task-switching whilst walking? An EEG/ERP study. EEG Data, gait measure matrices, & NASA-TLX scores",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Reiser, Julian Elias"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.14506179",
+      "URL": "https://zenodo.org/records/14506179"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1111/psyp.70122",
+    "https://zenodo.org/records/14506179"
+  ],
+  "EthicsApprovals": [
+    "The study was approved by the local ethics committee of the Leibniz Research Centre for Working Environment and Human Factors and was conducted in accordance with the Declaration of Helsinki."
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

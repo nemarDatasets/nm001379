@@ -1,0 +1,39 @@
+# How do humans process audiovisual cues for task-switching whilst walking? An EEG/ERP study. EEG Data, gait measure matrices, & NASA-TLX scores
+
+## What this dataset is
+
+BIDS (raw) EEG dataset: How do humans process audiovisual cues for task-switching whilst walking? An EEG/ERP study. EEG Data, gait measure matrices, & NASA-TLX scores. This deposit contains 22 participant(s); 22 EEG recording(s); task(s): gsprep. Source record: https://zenodo.org/records/14506179.
+Data files accompanying the manuscript submission for Psychophysiology. gs_vpXX_prepro.set: Raw EEG data after start and end trigger correction (GS00), but before preprocessing. To save data storage space only those datasets were uploaded that are statistically analyzed in the manuscript. gs_vpXX_stepmatl.mat: Subject-specific table comprising gait quantification data (calculated in GS01_prepro_gait). Only the quantified gait data are provided as the raw gait files would go beyond the file size upload constraints of data hosts (simply too large and too many). Of course, raw gait data files will be provided upon request.
+
+This BIDS dataset contains 22 recordings (22 EEGLAB) from 22 subject labels, 27.4 h of data in total (measured from the file headers).
+
+
+## Citation and contact
+
+Reiser, Julian Elias. "How do humans process audiovisual cues for task-switching whilst walking? An EEG/ERP study. EEG Data, gait measure matrices, & NASA-TLX scores". https://zenodo.org/records/14506179. This deposit is a BIDS conversion of that release (EEGLAB signals rewritten as float32 BrainVision, see below).
+
+## Source
+Upstream record: How do humans process audiovisual cues for task-switching whilst walking? An EEG/ERP study. EEG Data, gait measure matrices, & NASA-TLX scores, https://doi.org/10.5281/zenodo.14506179 (CC-BY-4.0), retrieved 2026-12-09.
+Associated publication: https://doi.org/10.1111/psyp.70122
+Participant count: the upstream record's description states no participant count (its other files or its paper may); the 22 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+
+## What was converted
+- Every EEG/physiological recording in EEGLAB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+
+- The source recordings were EEGLAB `.set` files (22 converted). NEMAR does not distribute MATLAB containers, so each was rewritten as BrainVision (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and pybv. Sample values agree with the source to float32 precision (largest relative difference 6.0e-08) and the 171660 event markers inside the recorded samples were preserved.
+
+## What was left out
+Files of the upstream record that are not recordings are not part of this deposit: 44 .mat file(s); 22 .set file(s); 1 .xlsx file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+
+## Conversion
+
+Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal values preserved (EEGLAB sources to float32 precision). Sidecar sampling frequency: 500.0 Hz.
+
+## Licence and ethics status (2026-12-09)
+
+- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
+- Ethics approvals recorded in dataset_description.json: The study was approved by the local ethics committee of the Leibniz Research Centre for Working Environment and Human Factors and was conducted in accordance with the Declaration of Helsinki.
+
+## At a glance
+
+- 22 participant(s); 22 EEG recording(s); task(s): gsprep; device (sidecar): Brain Products; sampling 500.0 Hz (signal values preserved, EEGLAB sources to float32 precision; details in Conversion above).
