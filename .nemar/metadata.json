@@ -1,0 +1,89 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Reiser, Julian Elias": {
+      "orcid": "0000-0001-9147-2916",
+      "affiliations": [
+        {
+          "name": "Leibniz Research Centre for Working Environment and Human Factors",
+          "identifier": "https://ror.org/05cj29x94",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.14506179",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1111/psyp.70122",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001379",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001379",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "How do humans process audiovisual cues for task-switching whilst walking? An EEG/ERP study. EEG Data, gait measure matrices, & NASA-TLX scores",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "15.27 GB (68 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "This dataset provides EEG recordings from 22 participants who processed audiovisual cues for task-switching while walking. It also covers the accompanying gait measure matrices and NASA-TLX workload scores, and it supports an EEG/ERP study of cognitive-motor multitasking published in Psychophysiology. The EEG data are provided in BIDS format as BrainVision files converted from EEGLAB, sampled at 500 Hz.",
+  "methods_description": "EEG was recorded with a Brain Products system at 500 Hz while participants walked and performed task-switching with audiovisual cues. Raw EEG is provided after start and end trigger correction but before preprocessing. Gait quantification data are provided as subject-specific matrices. The original EEGLAB files were rewritten as float32 BrainVision files.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "task switching"
+    },
+    {
+      "term": "Walking",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D016138"
+    },
+    {
+      "term": "Gait",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005684"
+    },
+    {
+      "term": "audiovisual cues"
+    },
+    {
+      "term": "NASA-TLX"
+    }
+  ],
+  "source_hash": "e261f82b15973f90193b92c9d67fd67866d35a8ee0d8410f8199d2342e73cd0a"
+}
