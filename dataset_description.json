@@ -9,7 +9,8 @@
   "SourceDatasets": [
     {
       "DOI": "10.5281/zenodo.14506179",
-      "URL": "https://zenodo.org/records/14506179"
+      "URL": "https://zenodo.org/records/14506179",
+      "Version": "2025-01-08"
     }
   ],
   "ReferencesAndLinks": [
@@ -19,6 +20,6 @@
   "EthicsApprovals": [
     "The study was approved by the local ethics committee of the Leibniz Research Centre for Working Environment and Human Factors and was conducted in accordance with the Declaration of Helsinki."
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the upstream dataset release (Reiser, 2025, Zenodo, https://doi.org/10.5281/zenodo.14506179) and the associated article in Psychophysiology (https://doi.org/10.1111/psyp.70122)."
 }

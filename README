@@ -2,38 +2,28 @@
 
 ## What this dataset is
 
-BIDS (raw) EEG dataset: How do humans process audiovisual cues for task-switching whilst walking? An EEG/ERP study. EEG Data, gait measure matrices, & NASA-TLX scores. This deposit contains 22 participant(s); 22 EEG recording(s); task(s): gsprep. Source record: https://zenodo.org/records/14506179.
-Data files accompanying the manuscript submission for Psychophysiology. gs_vpXX_prepro.set: Raw EEG data after start and end trigger correction (GS00), but before preprocessing. To save data storage space only those datasets were uploaded that are statistically analyzed in the manuscript. gs_vpXX_stepmatl.mat: Subject-specific table comprising gait quantification data (calculated in GS01_prepro_gait). Only the quantified gait data are provided as the raw gait files would go beyond the file size upload constraints of data hosts (simply too large and too many). Of course, raw gait data files will be provided upon request.
+Mobile EEG and synchronized kinematic/force-plate time-series BIDS dataset (`DatasetType: "raw"`) from 22 healthy adults performing an audiovisual cued task-switching paradigm while standing, walking, and walking with treadmill perturbations (`task-gsprep`). `Name` preserves the published Zenodo dataset title verbatim; **recording scope of this NEMAR BIDS deposit**: this package contains all 22 continuous EEGLAB time-series recordings converted to IEEE float32 BrainVision format (`.vhdr`/`.vmrk`/`.eeg`, `27.43 h` total measured from recording headers), whereas the separate MATLAB gait summary tables (`44` `.mat` files) and NASA-TLX questionnaire workbook (`1` `.xlsx` file) from the upstream Zenodo release are not included here.
 
-This BIDS dataset contains 22 recordings (22 EEGLAB) from 22 subject labels, 27.4 h of data in total (measured from the file headers).
+## Source and upstream citation
 
+- Upstream dataset title: `How do humans process audiovisual cues for task-switching whilst walking? An EEG/ERP study. EEG Data, gait measure matrices, & NASA-TLX scores`
+- Pinned source release: Reiser, Julian Elias (2025). Zenodo, record `14506179` (published `2025-01-08`), https://doi.org/10.5281/zenodo.14506179 (`https://zenodo.org/records/14506179`).
+- Registered licence: `CC-BY-4.0` (Creative Commons Attribution 4.0 International; covers the converted BIDS recordings and `derivatives/neuralreport/`).
+- Associated publication: Reiser, J. E., et al. (2025). How do humans process audiovisual cues for task-switching whilst walking? An EEG/ERP study. *Psychophysiology*. https://doi.org/10.1111/psyp.70122
 
-## Citation and contact
+## Participants, hardware, channels, and conversion
 
-Reiser, Julian Elias. "How do humans process audiovisual cues for task-switching whilst walking? An EEG/ERP study. EEG Data, gait measure matrices, & NASA-TLX scores". https://zenodo.org/records/14506179. This deposit is a BIDS conversion of that release (EEGLAB signals rewritten as float32 BrainVision, see below).
+- Participants: 22 (`sub-02` to `sub-27`, matching the 22 healthy adults reported in `10.1111/psyp.70122` and all 22 `gs_vpXX_prep.set` files in the pinned upstream Zenodo release). `participants.tsv` lists subject labels only.
+- Acquisition hardware and channels: Recorded at `500 Hz` (24-bit) using a 64-electrode ActiCap Snap cap and two connected mobile **Brain Products LiveAmp 64** amplifiers in a GRAIL dual-belt treadmill virtual-reality laboratory. Each recording contains 83 channels:
+  - `64` scalp `EEG` channels (`Fp1`-`PO8`, in `uV`), and
+  - `19` synchronized auxiliary `MISC` channels (`x_dir`, `y_dir`, `z_dir` LiveAmp accelerometer axes; `12` bilateral heel/toe motion-capture position tracks `RightToe/RightHeel/LeftToe/LeftHeel.PosX/Y/Z`; and `4` treadmill force-plate center-of-pressure tracks `FP1/FP2.CopX/Z`).
+- Upstream state vs. conversion: As documented by the upstream record, `gs_vpXX_prep.set` holds the continuous unepoched, unfiltered raw recordings after start/end trigger cleanup (`GS00`) prior to ERP/spectral preprocessing. Each EEGLAB `.set` file was rewritten to IEEE float32 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) via MNE-Python and `pybv` (maximum relative float32 difference `6.0e-08`), preserving all `171,660` event markers.
 
-## Source
-Upstream record: How do humans process audiovisual cues for task-switching whilst walking? An EEG/ERP study. EEG Data, gait measure matrices, & NASA-TLX scores, https://doi.org/10.5281/zenodo.14506179 (CC-BY-4.0), retrieved 2026-12-09.
-Associated publication: https://doi.org/10.1111/psyp.70122
-Participant count: the upstream record's description states no participant count (its other files or its paper may); the 22 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+## What was omitted
 
-## What was converted
-- Every EEG/physiological recording in EEGLAB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+Of the 67 files in Zenodo record `14506179`, the 22 native EEGLAB `.set` containers, 44 subject-level MATLAB gait summary matrices (`gs_vpXX_stepmatl.mat`, `gs_vpXX_stepmatr.mat`), and 1 workload spreadsheet (`gs_nasatlx.xlsx`) are omitted and remain available at https://zenodo.org/records/14506179.
 
-- The source recordings were EEGLAB `.set` files (22 converted). NEMAR does not distribute MATLAB containers, so each was rewritten as BrainVision (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and pybv. Sample values agree with the source to float32 precision (largest relative difference 6.0e-08) and the 171660 event markers inside the recorded samples were preserved.
+## Ethics
 
-## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: 44 .mat file(s); 22 .set file(s); 1 .xlsx file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
-
-## Conversion
-
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal values preserved (EEGLAB sources to float32 precision). Sidecar sampling frequency: 500.0 Hz.
-
-## Licence and ethics status (2026-12-09)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- Ethics approvals recorded in dataset_description.json: The study was approved by the local ethics committee of the Leibniz Research Centre for Working Environment and Human Factors and was conducted in accordance with the Declaration of Helsinki.
-
-## At a glance
-
-- 22 participant(s); 22 EEG recording(s); task(s): gsprep; device (sidecar): Brain Products; sampling 500.0 Hz (signal values preserved, EEGLAB sources to float32 precision; details in Conversion above).
+`EthicsApprovals` quotes *Psychophysiology* (`10.1111/psyp.70122`, Section 2.1) verbatim:
+"The study was approved by the local ethics committee of the Leibniz Research Centre for Working Environment and Human Factors and was conducted in accordance with the Declaration of Helsinki."
