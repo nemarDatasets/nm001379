@@ -21,5 +21,6 @@
     "The study was approved by the local ethics committee of the Leibniz Research Centre for Working Environment and Human Factors and was conducted in accordance with the Declaration of Helsinki."
   ],
   "Version": "1.0.2",
-  "HowToAcknowledge": "Please cite the upstream dataset release (Reiser, 2025, Zenodo, https://doi.org/10.5281/zenodo.14506179) and the associated article in Psychophysiology (https://doi.org/10.1111/psyp.70122)."
+  "HowToAcknowledge": "Please cite the upstream dataset release (Reiser, 2025, Zenodo, https://doi.org/10.5281/zenodo.14506179) and the associated article in Psychophysiology (https://doi.org/10.1111/psyp.70122).",
+  "DatasetDOI": "10.82901/nemar.nm001379"
 }
