@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "How do humans process audiovisual cues for task-switching whilst walking? An EEG/ERP study. EEG Data, gait measure matrices, & NASA-TLX scores",
-  "description": "Mobile EEG recordings from 22 healthy adults performing an audiovisual cued task-switching paradigm while standing, walking, and walking with treadmill perturbations. Data were collected in a GRAIL dual-belt treadmill virtual-reality laboratory and include 64-channel EEG with synchronized accelerometer, motion-capture heel/toe, and force-plate center-of-pressure channels. This BIDS deposit contains the continuous recordings converted to BrainVision format; the gait summary matrices and NASA-TLX scores are available only in the upstream Zenodo release.",
-  "methods_description": "EEG was recorded at 500 Hz (24-bit) with a 64-electrode ActiCap Snap cap and two connected Brain Products LiveAmp 64 mobile amplifiers. Auxiliary channels captured LiveAmp accelerometer axes, bilateral heel/toe motion-capture positions, and treadmill force-plate center-of-pressure. The continuous, unfiltered EEGLAB recordings were converted to float32 BrainVision format via MNE-Python and pybv, preserving all event markers.",
+  "description": "Mobile EEG dataset from 22 healthy adults performing an audiovisual cued task-switching paradigm while standing, walking, and walking with treadmill perturbations in a GRAIL dual-belt virtual-reality treadmill laboratory. It contains continuous 64-channel EEG recordings with synchronized accelerometer, motion-capture heel/toe, and force-plate center-of-pressure channels, converted to BrainVision format. The dataset supports investigation of how humans process audiovisual cues for task switching during gait.",
+  "methods_description": "EEG was recorded at 500 Hz (24-bit) with a 64-electrode ActiCap Snap cap and two mobile Brain Products LiveAmp 64 amplifiers. Auxiliary channels captured LiveAmp accelerometer axes, motion-capture heel/toe positions, and treadmill force-plate center-of-pressure. Original EEGLAB recordings were converted to float32 BrainVision format via MNE-Python and pybv, preserving all event markers.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -85,5 +85,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "39f375e2d54f5a4de148fdc42209c935c8e1e868c30867e155ffaf402d04449c"
+  "source_hash": "9427b79e0c1ff88fe8858dec90a64d6fe7244abefece0bfe36c4613f129113bd"
 }
